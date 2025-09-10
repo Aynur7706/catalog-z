@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Photo Details</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="details"></div>
+
+<script>
+const urlParams = new URLSearchParams(window.location.search);
+const id = urlParams.get('id');
+
+fetch('app.json')
+  .then(res => res.json())
+  .then(data => {
+    const products = data.photos; // JSON-da photos arrayi
+    const product = products.find(p => p.id == id);
+
+    if (!product) {
+      document.getElementById('details').innerHTML = '<p>Product not found.</p>';
+      return;
+    }
+
+    document.getElementById('details').innerHTML = `
+      <h1>${product.title}</h1>
+      <img src="${product.image}" alt="${product.title}" style="width:60%;max-width:600px">
+      <p><strong>Views:</strong> ${product.views}</p>
+      <p><strong>Date:</strong> ${product.date}</p>
+      <p><strong>Dimension:</strong> ${product.dimension}</p>
+      <p><strong>Format:</strong> ${product.format}</p>
+      <p><strong>Tags:</strong> ${product.tags.join(', ')}</p>
+    `;
+  })
+  .catch(err => console.error(err));
+</script>
+h
+</body>
+</html>

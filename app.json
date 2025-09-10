@@ -1,0 +1,157 @@
+{
+  "siteConfig": {
+    "title": "Catalog-Z",
+    "description": "Catalog-Z is free Bootstrap 5 Alpha 2 HTML Template for video and photo websites",
+    "logo": "fas fa-camera",
+    "version": "1.0.0"
+  },
+  "navigation": {
+    "brand": {
+      "text": "Catalog-Z",
+      "icon": "fas fa-camera",
+      "href": "#"
+    },
+    "links": [
+      { "text": "Photos", "href": "#photos", "active": true },
+      { "text": "Videos", "href": "#videos", "active": false },
+      { "text": "About", "href": "#about", "active": false },
+      { "text": "Contact", "href": "#contact", "active": false }
+    ]
+  },
+  "hero": {
+    "title": "Welcome to Catalog-Z",
+    "subtitle": "Discover amazing products from our collection",
+    "searchPlaceholder": "Search products...",
+    "backgroundColors": ["#17a2b8", "#28a745"]
+  },
+  "sections": {
+    "products": {
+      "title": "Latest Products",
+      "id": "photos",
+      "productsPerPage": 8,
+      "api": {
+        "url": "https://fakestoreapi.com/products",
+        "method": "GET"
+      }
+    }
+  },
+  "about": {
+    "title": "About Catalog-Z",
+    "description": "Catalog-Z is free Bootstrap 5 Alpha 2 HTML Template for video and photo websites. You can freely use this TemplateMo layout for a front-end integration with any kind of CMS website.",
+    "links": [
+      { "text": "Advertise", "href": "#" },
+      { "text": "Support", "href": "#" },
+      { "text": "Our Company", "href": "#" },
+      { "text": "Contact", "href": "#" }
+    ]
+  },
+  "footer": {
+    "company": {
+      "name": "Catalog-Z Company",
+      "year": 2020,
+      "description": "Catalog-Z is free Bootstrap 5 Alpha 2 HTML Template for video and photo websites. You can freely use this TemplateMo layout for a front-end integration with any kind of CMS website."
+    },
+    "links": [
+      { "text": "Advertise", "href": "#" },
+      { "text": "Support", "href": "#" },
+      { "text": "Our Company", "href": "#" },
+      { "text": "Contact", "href": "#" }
+    ],
+    "socialMedia": [
+      { "platform": "Facebook", "icon": "fab fa-facebook-f", "href": "#" },
+      { "platform": "Twitter", "icon": "fab fa-twitter", "href": "#" },
+      { "platform": "Instagram", "icon": "fab fa-instagram", "href": "#" },
+      { "platform": "Pinterest", "icon": "fab fa-pinterest", "href": "#" }
+    ],
+    "legal": [
+      { "text": "Terms of Use", "href": "#" },
+      { "text": "Privacy Policy", "href": "#" }
+    ],
+    "credits": {
+      "designer": "TemplateMo",
+      "href": "#"
+    }
+  },
+  "colors": {
+    "primary": "#17a2b8",
+    "secondary": "#28a745",
+    "success": "#28a745",
+    "info": "#17a2b8",
+    "warning": "#ffc107",
+    "danger": "#dc3545",
+    "light": "#f8f9fa",
+    "dark": "#2c3e50"
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "Search products...",
+      "debounceTime": 300
+    },
+    "pagination": {
+      "enabled": true,
+      "itemsPerPage": 8,
+      "showPageInfo": true
+    },
+    "productCard": {
+      "showRating": true,
+      "showCategory": true,
+      "showPrice": true,
+      "imageHeight": "250px"
+    },
+    "animations": {
+      "enabled": true,
+      "duration": "0.3s"
+    },
+    "responsiveBreakpoints": {
+      "mobile": "768px",
+      "tablet": "992px",
+      "desktop": "1200px"
+    }
+  },
+  "api": {
+    "baseUrl": "https://fakestoreapi.com",
+    "endpoints": {
+      "products": "/products",
+      "categories": "/products/categories",
+      "productById": "/products/:id",
+      "productsByCategory": "/products/category/:category"
+    },
+    "timeout": 10000,
+    "retries": 3
+  },
+  "meta": {
+    "keywords": ["catalog", "products", "shopping", "ecommerce", "bootstrap", "template"],
+    "author": "TemplateMo",
+    "robots": "index, follow",
+    "viewport": "width=device-width, initial-scale=1.0"
+  },
+  "localizations": {
+    "en": {
+      "search": "Search",
+      "noResults": "No products found",
+      "loading": "Loading...",
+      "error": "Something went wrong",
+      "tryAgain": "Try Again",
+      "previous": "Previous",
+      "next": "Next Page",
+      "page": "Page",
+      "of": "of",
+      "addToCart": "Add to Cart",
+      "viewDetails": "View Details"
+    },
+    "az": {
+      "search": "Axtar",
+      "noResults": "Heç bir məhsul tapılmadı",
+      "loading": "Yüklənir...",
+      "error": "Xəta baş verdi",
+      "tryAgain": "Yenidən Cəhd Et",
+      "previous": "Əvvəlki",
+      "next": "Növbəti Səhifə",
+      "page": "Səhifə",
+      "of": "/ ",
+      "addToCart": "Səbətə At",
+      "viewDetails": "Ətraflı Bax"
+    }
+  }
+}

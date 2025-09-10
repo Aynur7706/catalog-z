@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalog-Z</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+  <div class="container">
+    <div class="logo">
+      <i class="fas fa-film"></i>
+      <span>Catalog-Z</span>
+    </div>
+
+    <nav class="nav" id="nav">
+      <a href="#" class="nav-link active">Photos</a>
+      <a href="#" class="nav-link">Videos</a>
+      <a href="#" class="nav-link">About</a>
+      <a href="#" class="nav-link">Contact</a>
+    </nav>
+
+    <!-- Hamburger icon -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</header>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="pelican-image">
+      </div>
+      <div class="search-container">
+        <input type="text" class="search-input" placeholder="Search" id="searchInput">
+        <button class="search-btn" onclick="performSearch()">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Latest Photos -->
+
+  <main>
+    <div class="row main">
+      <h2 class="col-6 tm-text-primary">
+        Latest Photos
+      </h2>
+      <div class="col-6 text-end d-flex justify-content-end align-items-center">
+        <form action="" class="page-form">
+          <label>Page</label>
+          <input type="text" value="1" size="1" class="input-primary">
+          <span>of 200</span>
+        </form>
+      </div>
+    </div>
+  
+    <div class="gallery">
+      <div class="card">
+        <div class="image-container">
+          <img src="images/img-01.jpg" alt="Bus">
+          <a href="product-detail.html"><div class="overlay">HANGERS</div>
+        </div></a>
+        <div class="info">
+          <p>10 Sep 2025</p>
+          <span>9,906 views</span>
+        </div>
+      </div>
+
+
+      <div class="card">
+        <div class="image-container">
+          <img src=images/img-02.jpg alt="Car">
+          <div class="overlay">PERFUMES</div>
+        </div>
+
+        <div class="info">
+          <p>12 Sep 2025</p>
+          <span>16,100 views</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="image-container">
+          <img src=images/img-03.jpg alt="">
+          <div class="overlay">CLOCKS</div>
+        </div>
+
+        <div class="info">
+          <p>14 Sep 2025</p>
+          <span>12,460 views</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="image-container">
+          <img src=images/img-04.jpg
+           alt="">
+          <div class="overlay">PLANTS</div>
+        </div>
+
+        <div class="info">
+          <p>16 Sep 2025</p>
+          <span>11,402 views</span>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div class="pagination">
+    <button class="btn btn-secondary" id="prevBtn" onclick="previousPage()">Previous</button>
+    <div class="page-numbers" id="pageNumbers">
+      <!-- Page numbers will be loaded here -->
+    </div>
+    <button class="btn btn-primary" id="nextBtn" onclick="nextPage()">Next Page</button>
+  </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>About Catalog-Z</h3>
+          <p>Catalog-Z is free <a href="bootstrap.com">Bootstrap 5</a> Alpha 2 HTML Template for video and photo
+            websites. You can freely use this TemplateMo layout for a front-end integration with any kind of CMS
+            website.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Our Links</h3>
+          <ul class="footer-links">
+            <li><a href="#">Advertise</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Our Company</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+          </div>
+          <div class="legal-links">
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright 2020 Catalog-Z Company. All rights reserved.</p>
+        <p>Designed by TemplateMo</p>
+      </div>
+    </div>
+  </footer>
+</body>
+<script src="app.js"></script>
+<script>
+  $(window).on("load", function () {
+    $('body').addClass('loaded');
+  });
+</script>
+
+</html>
